@@ -1,2 +1,5 @@
-Иванова Екатерина Ивановна, 22, 4 попугая, 1 кот и собака
-
+First_name: Mary,
+Last_name Kurbasova,
+Age: 23,
+Amount_of_pets: 1,
+Wish_salary: 500
